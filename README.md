@@ -77,24 +77,6 @@ Upvotes: 350
 
 ---
 
-## 🔐 Security Notes
-- **Never hardcode your real Gmail password** in the script.
-- Always use **App Passwords** for Gmail.
-- Consider using environment variables for storing sensitive credentials:
-  ```python
-  import os
-  PASSWORD = os.environ.get("PASSWORD")
-  ```
-
----
-
-## 🤝 Contributing
-Pull requests are welcome! If you’d like to add features (like sending top 3 articles, HTML email formatting, or scheduling with cron/Task Scheduler), feel free to fork and improve.
-
----
-
 ## 📜 License
 This project is licensed under the MIT License.
 ```
-
----
